@@ -1,0 +1,20 @@
+variable "db_password" {}
+variable "vpc_id" {}
+variable "subnet_ids" {}
+variable "cidr_blocks" {}
+variable "db_port" {}
+variable "ingress_protocol" {}
+variable "egress_protocol" {}
+variable "rds_sg" {}
+
+variable "allocated_storage" {}
+variable "db_engine" {}
+variable "db_engine_version" {}
+variable "db_instance_class" {}
+variable "db_name" {}
+variable "db_backup_retention_period" {}
+variable "db_backup_window" {}
+variable "db_maintenance_window" {}
+variable "allow_all_port" {}
+variable "db_username" {}
+variable "db_engine_pggroup" {}
